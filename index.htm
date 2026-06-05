@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzaria</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Pizzaria</h1>
+    <p>As melhores pizzas da cidade</p>
+</header>
+
+<div class="container">
+
+    <section class="menu">
+
+        <div class="card">
+            <img src="img/calabresa.jpg" alt="Calabresa">
+            <div class="card-content">
+                <h3>Calabresa</h3>
+                <p>Molho, queijo e calabresa.</p>
+                <div class="preco">R$ 35,00</div>
+                <button onclick="adicionar('Calabresa',35)">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="img/marguerita.jpg" alt="Marguerita">
+            <div class="card-content">
+                <h3>Marguerita</h3>
+                <p>Tomate, manjericão e queijo.</p>
+                <div class="preco">R$ 38,00</div>
+                <button onclick="adicionar('Marguerita',38)">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="img/frango-catupiry.jpg" alt="Frango com Catupiry">
+            <div class="card-content">
+                <h3>Frango com Catupiry</h3>
+                <p>Frango desfiado e catupiry.</p>
+                <div class="preco">R$ 42,00</div>
+                <button onclick="adicionar('Frango com Catupiry',42)">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="img/portuguesa.jpg" alt="Portuguesa">
+            <div class="card-content">
+                <h3>Portuguesa</h3>
+                <p>Presunto, ovo e cebola.</p>
+                <div class="preco">R$ 45,00</div>
+                <button onclick="adicionar('Portuguesa',45)">Adicionar</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="img/quatro-queijos.jpg" alt="Quatro Queijos">
+            <div class="card-content">
+                <h3>Quatro Queijos</h3>
+                <p>Mussarela, parmesão e provolone.</p>
+                <div class="preco">R$ 48,00</div>
+                <button onclick="adicionar('Quatro Queijos',48)">Adicionar</button>
+            </div>
+        </div>
+<div class="card">
+    <img src="img/chocolate.jpg" alt="Pizza de Chocolate">
+    <div class="card-content">
+        <h3>Chocolate</h3>
+        <p>Chocolate ao leite com granulado.</p>
+        <div class="preco">R$ 40,00</div>
+        <button onclick="adicionar('Chocolate',40)">
+            Adicionar
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="img/morango-chocolate.jpg" alt="Pizza de Morango com Chocolate">
+    <div class="card-content">
+        <h3>Morango com Chocolate</h3>
+        <p>Chocolate ao leite e morangos frescos.</p>
+        <div class="preco">R$ 45,00</div>
+        <button onclick="adicionar('Morango com Chocolate',45)">
+            Adicionar
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="img/banana-canela.jpg" alt="Pizza de Banana com Canela">
+    <div class="card-content">
+        <h3>Banana com Canela</h3>
+        <p>Banana caramelizada com canela.</p>
+        <div class="preco">R$ 42,00</div>
+        <button onclick="adicionar('Banana com Canela',42)">
+            Adicionar
+        </button>
+    </div>
+</div>
+    </section>
+
+    <aside class="carrinho">
+        <h2>🛒 Carrinho</h2>
+
+        <div id="listaCarrinho"></div>
+
+        <div class="total">
+            Total: R$ <span id="total">0.00</span>
+        </div>
+
+        <button class="finalizar" onclick="finalizarPedido()">
+            Finalizar Pedido
+        </button>
+    </aside>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
